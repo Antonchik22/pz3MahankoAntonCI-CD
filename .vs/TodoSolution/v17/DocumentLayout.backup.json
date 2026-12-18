@@ -56,7 +56,7 @@
               "RelativeDocumentMoniker": ".github\\workflows\\publish-package.yml",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\TodoSolution\\.github\\workflows\\publish-package.yml",
               "RelativeToolTip": ".github\\workflows\\publish-package.yml",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAUwBoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAUwA0AAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
               "WhenOpened": "2026-12-18T08:40:33.921Z",
               "EditorCaption": ""
@@ -71,8 +71,7 @@
               "RelativeToolTip": ".github\\workflows\\ci.yml",
               "ViewState": "AgIAABEAAAAAAAAAAAAIwCYAAABNAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
-              "WhenOpened": "2026-12-18T08:37:34.012Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-18T08:37:34.012Z"
             },
             {
               "$type": "Document",
