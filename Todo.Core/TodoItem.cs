@@ -23,4 +23,4 @@
             Title = newTitle.Trim();
         }
     }
-}   
+}

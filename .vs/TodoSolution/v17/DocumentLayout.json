@@ -70,8 +70,7 @@
               "RelativeToolTip": ".github\\workflows\\ci.yml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
-              "WhenOpened": "2026-12-18T08:37:34.012Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-18T08:37:34.012Z"
             },
             {
               "$type": "Document",
@@ -105,7 +104,7 @@
               "RelativeDocumentMoniker": "Todo.Core.Tests\\TodoListTests.cs",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\TodoSolution\\Todo.Core.Tests\\TodoListTests.cs",
               "RelativeToolTip": "Todo.Core.Tests\\TodoListTests.cs",
-              "ViewState": "AgIAACcAAAAAAAAAAAAcwEMAAABdAAAAAAAAAA==",
+              "ViewState": "AgIAACcAAAAAAAAAAAAcwDgAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-18T08:29:22.39Z",
               "EditorCaption": ""
@@ -118,7 +117,7 @@
               "RelativeDocumentMoniker": "Todo.Core\\TodoList.cs",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\TodoSolution\\Todo.Core\\TodoList.cs",
               "RelativeToolTip": "Todo.Core\\TodoList.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAcwCgAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-18T08:28:50.486Z",
               "EditorCaption": ""
@@ -131,7 +130,7 @@
               "RelativeDocumentMoniker": "Todo.Core\\TodoItem.cs",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\TodoSolution\\Todo.Core\\TodoItem.cs",
               "RelativeToolTip": "Todo.Core\\TodoItem.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAEAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-18T08:28:18.183Z",
               "EditorCaption": ""
