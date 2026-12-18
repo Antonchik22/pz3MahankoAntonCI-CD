@@ -2,8 +2,10 @@
   "ExpandedNodes": [
     "",
     "\\.github",
-    "\\.github\\workflows"
+    "\\.github\\workflows",
+    "\\Todo.Core",
+    "\\Todo.Core.Tests"
   ],
-  "SelectedNode": "\\.github\\workflows\\ci.yml",
+  "SelectedNode": "\\Todo.Core.Tests\\TodoListTests.cs",
   "PreviewInSolutionExplorer": false
 }

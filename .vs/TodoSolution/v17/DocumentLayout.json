@@ -3,6 +3,18 @@
   "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\TodoSolution\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin\\source\\repos\\TodoSolution\\Todo.Core.Tests\\TodoListTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Todo.Core.Tests\\TodoListTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin\\source\\repos\\TodoSolution\\Todo.Core\\TodoItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Todo.Core\\TodoItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin\\source\\repos\\TodoSolution\\Todo.Core\\TodoList.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Todo.Core\\TodoList.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin\\source\\repos\\TodoSolution\\.github\\workflows\\ci.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.github\\workflows\\ci.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
@@ -17,18 +29,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin\\source\\repos\\TodoSolution\\Todo.Core.Tests\\Todo.Core.Tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Todo.Core.Tests\\Todo.Core.Tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin\\source\\repos\\TodoSolution\\Todo.Core.Tests\\TodoListTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Todo.Core.Tests\\TodoListTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin\\source\\repos\\TodoSolution\\Todo.Core\\TodoList.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Todo.Core\\TodoList.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin\\source\\repos\\TodoSolution\\Todo.Core\\TodoItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Todo.Core\\TodoItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,7 +38,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -50,7 +50,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "publish-package.yml",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TodoSolution\\.github\\workflows\\publish-package.yml",
               "RelativeDocumentMoniker": ".github\\workflows\\publish-package.yml",
@@ -58,12 +58,11 @@
               "RelativeToolTip": ".github\\workflows\\publish-package.yml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
-              "WhenOpened": "2026-12-18T08:40:33.921Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-18T08:40:33.921Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "ci.yml",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TodoSolution\\.github\\workflows\\ci.yml",
               "RelativeDocumentMoniker": ".github\\workflows\\ci.yml",
@@ -76,7 +75,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "Todo.Core.csproj",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TodoSolution\\Todo.Core\\Todo.Core.csproj",
               "RelativeDocumentMoniker": "Todo.Core\\Todo.Core.csproj",
@@ -88,7 +87,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "Todo.Core.Tests.csproj",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TodoSolution\\Todo.Core.Tests\\Todo.Core.Tests.csproj",
               "RelativeDocumentMoniker": "Todo.Core.Tests\\Todo.Core.Tests.csproj",
@@ -100,39 +99,42 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "TodoListTests.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TodoSolution\\Todo.Core.Tests\\TodoListTests.cs",
               "RelativeDocumentMoniker": "Todo.Core.Tests\\TodoListTests.cs",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\TodoSolution\\Todo.Core.Tests\\TodoListTests.cs",
               "RelativeToolTip": "Todo.Core.Tests\\TodoListTests.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAQwB4AAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAACcAAAAAAAAAAAAcwEMAAABdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-18T08:29:22.39Z"
+              "WhenOpened": "2026-12-18T08:29:22.39Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 2,
               "Title": "TodoList.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TodoSolution\\Todo.Core\\TodoList.cs",
               "RelativeDocumentMoniker": "Todo.Core\\TodoList.cs",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\TodoSolution\\Todo.Core\\TodoList.cs",
               "RelativeToolTip": "Todo.Core\\TodoList.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAABEAAAAAAAAAAAAcwCgAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-18T08:28:50.486Z"
+              "WhenOpened": "2026-12-18T08:28:50.486Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 1,
               "Title": "TodoItem.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TodoSolution\\Todo.Core\\TodoItem.cs",
               "RelativeDocumentMoniker": "Todo.Core\\TodoItem.cs",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\TodoSolution\\Todo.Core\\TodoItem.cs",
               "RelativeToolTip": "Todo.Core\\TodoItem.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAwAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-18T08:28:18.183Z"
+              "WhenOpened": "2026-12-18T08:28:18.183Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Bookmark",

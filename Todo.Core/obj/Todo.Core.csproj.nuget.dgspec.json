@@ -5,7 +5,7 @@
   },
   "projects": {
     "C:\\Users\\Admin\\source\\repos\\TodoSolution\\Todo.Core\\Todo.Core.csproj": {
-      "version": "1.0.0",
+      "version": "0.1.0",
       "restore": {
         "projectUniqueName": "C:\\Users\\Admin\\source\\repos\\TodoSolution\\Todo.Core\\Todo.Core.csproj",
         "projectName": "Todo.Core",
@@ -26,7 +26,8 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "https://api.nuget.org/v3/index.json": {}
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.pkg.github.com/Antonchik22/index.json": {}
         },
         "frameworks": {
           "net8.0": {

@@ -1,5 +1,7 @@
 ﻿using System.Collections.Generic;
 using System.Linq;
+using System.IO;
+using System.Text.Json;
 namespace Todo.Core
 {
     public class TodoList
@@ -18,4 +20,23 @@ namespace Todo.Core
        StringComparison.OrdinalIgnoreCase));
         public int Count => _items.Count;
     }
-}
+    public void Save(string path)
+        {
+            var options = new JsonSerializerOptions { WriteIndented = true };
+            var json = JsonSerializer.Serialize(_items, options);
+            File.WriteAllText(path, json);
+        }
+
+        public void Load(string path)
+        {
+            if (!File.Exists(path))
+                throw new FileNotFoundException("Файл не найден", path);
+
+            var json = File.ReadAllText(path);
+            var loaded = JsonSerializer.Deserialize<List<TodoItem>>(json);
+
+            _items.Clear();
+            if (loaded != null)
+                _items.AddRange(loaded);
+        }
+    }

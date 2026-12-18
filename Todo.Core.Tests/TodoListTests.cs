@@ -31,5 +31,41 @@ namespace Todo.Core.Tests
             Assert.Single(found);
             Assert.Equal("Buy milk", found[0].Title);
         }
+
+        [Fact]
+        public void Save_And_Load_RoundTrips()
+        {
+            var path = Path.GetTempFileName();
+            try
+            {
+                var list = new TodoList();
+                var t1 = list.Add("Task one");
+                var t2 = list.Add("Task two");
+                t2.MarkDone();
+
+                list.Save(path);
+
+                var loaded = new TodoList();
+                loaded.Load(path);
+
+                Assert.Equal(2, loaded.Count);
+                Assert.Equal("Task one", loaded.Items[0].Title);
+                Assert.False(loaded.Items[0].IsDone);
+                Assert.Equal("Task two", loaded.Items[1].Title);
+                Assert.True(loaded.Items[1].IsDone);
+                Assert.Equal(t2.Id, loaded.Items[1].Id);
+            }
+            finally
+            {
+                if (File.Exists(path)) File.Delete(path);
+            }
+        }
+
+        [Fact]
+        public void Load_Throws_WhenFileMissing()
+        {
+            var list = new TodoList();
+            Assert.Throws<FileNotFoundException>(() => list.Load("no_such_file_12345.json"));
+        }
     }
 }
