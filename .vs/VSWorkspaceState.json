@@ -4,6 +4,6 @@
     "\\.github",
     "\\.github\\workflows"
   ],
-  "SelectedNode": "\\.github\\workflows\\ci.yml",
+  "SelectedNode": "\\.github\\workflows\\publish-package.yml",
   "PreviewInSolutionExplorer": false
 }
